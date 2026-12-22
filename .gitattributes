@@ -1,0 +1,6 @@
+# Shell scripts and Makefiles must keep LF line endings to run on Linux
+Makefile      text eol=lf
+Assembler     text eol=lf
+VMtranslator  text eol=lf
+JackAnalyzer  text eol=lf
+JackCompiler  text eol=lf

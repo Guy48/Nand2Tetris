@@ -1,0 +1,43 @@
+// This file is part of www.nand2tetris.org
+// and the book "The Elements of Computing Systems"
+// by Nisan and Schocken, MIT Press.
+// File name: projects/08/ProgramFlow/BasicLoop/BasicLoop.vm
+
+// Computes the sum 1 + 2 + ... + argument[0] and pushes the 
+// result onto the stack. Argument[0] is initialized by the test 
+// script before this code starts running.
+push constant 0
+push constant 2
+lt                     // checks if n<2
+
+push constant 2
+push constant 0
+gt                     // checks if n<2
+
+push constant 1
+push constant 2
+sub
+push constant 2
+lt                     // checks if n<2
+
+push constant 2
+push constant 2
+eq                     // checks if n<2
+
+///// 0
+
+push constant 0
+push constant 2
+gt                     // checks if n<2
+
+
+push constant 2
+push constant 0
+eq                     // checks if n<2
+
+
+push constant 2
+push constant 1
+push constant 2
+sub
+lt                     // checks if n<2
